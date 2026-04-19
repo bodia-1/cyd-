@@ -23,7 +23,6 @@ void setup() {
 }
 
 void loop() {
-    // Ничего не делаем, чтобы не упасть в loop
     tft.setTextColor(TFT_WHITE);
     tft.setTextSize(3);
     const char* text[6] = {"Hello", "from", "Bodia", "I use", "ARCH", "BTW!"};
